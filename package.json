@@ -1,0 +1,19 @@
+{
+  "name": "node-weather-cli",
+  "version": "1.0.0",
+  "description": "A simple command-line weather application that fetches and displays weather data",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "weather",
+    "cli",
+    "node.js"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {}
+}
